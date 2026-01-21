@@ -1,0 +1,17 @@
+{
+  "name": "e2e-playwright-bdd",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "pw:install": "playwright install --with-deps",
+    "bdd": "cucumber-js \"features/**/*.feature\" --require-module ts-node/register --require \"src/**/*.ts\"",
+    "bdd:html": "cucumber-js \"features/**/*.feature\" --require-module ts-node/register --require \"src/**/*.ts\" --format html:reports/cucumber.html"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.0",
+    "@playwright/test": "^1.57.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
+
